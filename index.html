@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="data:,">
+    <title>TP3 – Déchets par département</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        #tooltip {
+            position: absolute;
+            /* placée librement par-dessus la page */
+            opacity: 0;
+            /* invisible au départ */
+            pointer-events: none;
+            /* ne bloque pas la souris */
+            background: white;
+            border: 1px solid #999;
+            border-radius: 4px;
+            padding: 6px 10px;
+            font-family: sans-serif;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Tonnages de déchets en déchèterie</h1>
+    <div style="margin: 1.5rem 0;">
+        <label for="slider">Année : <span id="annee-label">2009</span></label><br>
+        <input id="slider" type="range" value="0" min="0" max="6" step="1" style="width: 280px;">
+    </div>
+    <div id="carte"></div>
+
+    <div id="tooltip"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
